@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ingrid walczak · cupons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FBF4E6;
+  --surface:#FFFFFF;
+  --ink:#231F20;
+  --ink-soft:#75666D;
+  --mauve:#A9557B;
+  --mauve-ink:#FFFFFF;
+  --chip:#F6E1EB;
+  --line:#EAD7C4;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --cream:#211A1D; --surface:#2D2227; --ink:#FBF1F5; --ink-soft:#CDB6C1;
+    --mauve:#D98BB0; --mauve-ink:#231F20; --chip:#3D2A34; --line:#43323A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --cream:#211A1D; --surface:#2D2227; --ink:#FBF1F5; --ink-soft:#CDB6C1;
+  --mauve:#D98BB0; --mauve-ink:#231F20; --chip:#3D2A34; --line:#43323A; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0; background:var(--cream); color:var(--ink);
+  font-family:"Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size:14px; line-height:1.5; -webkit-font-smoothing:antialiased;
+}
+main{max-width:440px; margin:0 auto; padding:36px 20px 40px}
+
+header{text-align:center; margin-bottom:26px}
+h1{margin:0; font-weight:800; font-size:30px; line-height:1; letter-spacing:-.03em; text-transform:lowercase}
+h1 span{color:var(--mauve)}
+.tag{font-family:"Caveat", cursive; font-weight:700; color:var(--mauve); font-size:21px; margin:4px 0 6px}
+.handle{color:var(--ink-soft); text-decoration:none; font-size:13px; font-weight:500}
+
+.list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:12px}
+.item{background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:14px}
+.top{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:10px}
+.item h2{margin:0; font-weight:800; font-size:17px; letter-spacing:-.02em; text-transform:lowercase}
+.cat{color:var(--ink-soft); font-size:12px; white-space:nowrap}
+
+.code{
+  width:100%; appearance:none; cursor:pointer; text-align:left;
+  display:flex; justify-content:space-between; align-items:center; gap:8px;
+  background:var(--chip); color:var(--ink);
+  border:1px dashed var(--mauve); border-radius:12px;
+  padding:9px 12px; margin-bottom:8px; font:inherit;
+}
+.code b{font-weight:600; letter-spacing:.03em; overflow-wrap:anywhere}
+.code span{font-size:12px; color:var(--mauve); font-weight:600; white-space:nowrap}
+.shop{
+  display:block; text-align:center; text-decoration:none;
+  background:var(--mauve); color:var(--mauve-ink);
+  font-weight:600; font-size:14px; padding:12px; border-radius:999px;
+}
+.shop:hover{filter:brightness(1.07)}
+a:focus-visible, button:focus-visible{outline:2px solid var(--mauve); outline-offset:3px}
+
+.hint{margin:14px 0 0; text-align:center; font-size:12px; color:var(--ink-soft)}
+
+footer{margin-top:30px; padding-top:20px; border-top:1px solid var(--line); text-align:center}
+footer p{margin:0 0 10px; font-family:"Caveat", cursive; font-weight:700; font-size:21px; color:var(--mauve)}
+footer a{color:var(--ink); font-weight:600; font-size:13px; text-decoration:none; margin:0 10px; border-bottom:1px solid var(--mauve)}
+
+.toast{
+  position:fixed; left:50%; bottom:calc(20px + env(safe-area-inset-bottom,0px));
+  transform:translate(-50%,16px); opacity:0;
+  background:var(--ink); color:var(--cream);
+  padding:10px 18px; border-radius:999px; font-weight:600; font-size:13px;
+  transition:opacity .2s, transform .2s; pointer-events:none;
+}
+.toast.show{opacity:1; transform:translate(-50%,0)}
+@media (prefers-reduced-motion: reduce){ .toast{transition:none} }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ingrid <span>walczak</span></h1>
+    <p class="tag">meus cupons</p>
+    <a class="handle" href="https://www.instagram.com/dicasdaingridw/" target="_blank" rel="noopener">@dicasdaingridw</a>
+  </header>
+
+  <ul class="list">
+    <li class="item">
+      <div class="top"><h2>criacopo</h2><span class="cat">copos personalizados</span></div>
+      <button class="code" data-code="KINDICAS10" aria-label="Copiar cupom KINDICAS10"><b>KINDICAS10</b><span>copiar</span></button>
+      <a class="shop" href="https://criacopo.com.br/" target="_blank" rel="noopener">Clique aqui e compre na Criacopo</a>
+    </li>
+    <li class="item">
+      <div class="top"><h2>skelt</h2><span class="cat">skincare</span></div>
+      <button class="code" data-code="SKDICASDAINGRIDW" aria-label="Copiar cupom SKDICASDAINGRIDW"><b>SKDICASDAINGRIDW</b><span>copiar</span></button>
+      <a class="shop" href="https://www.skelt.com.br/?utm_source=creators&amp;utm_medium=SKDICASDAINGRIDW&amp;utm_campaign=inbazz" target="_blank" rel="noopener">Clique aqui e compre na Skelt</a>
+    </li>
+    <li class="item">
+      <div class="top"><h2>simple organic</h2><span class="cat">beleza natural</span></div>
+      <button class="code" data-code="S-DICASDAINGRIDW" aria-label="Copiar cupom S-DICASDAINGRIDW"><b>S-DICASDAINGRIDW</b><span>copiar</span></button>
+      <a class="shop" href="https://simpleorganic.com.br/discount/S-DICASDAINGRIDW" target="_blank" rel="noopener">Clique aqui e compre na Simple Organic</a>
+    </li>
+    <li class="item">
+      <div class="top"><h2>braé</h2><span class="cat">cabelos</span></div>
+      <button class="code" data-code="INGRIDF" aria-label="Copiar cupom INGRIDF"><b>INGRIDF</b><span>copiar</span></button>
+      <a class="shop" href="https://www.brae.com.br/?parceiro=ingridf&amp;utm_source=afiliadas&amp;utm_medium=link&amp;utm_campaign=ingridf" target="_blank" rel="noopener">Clique aqui e compre na Braé</a>
+    </li>
+    <li class="item">
+      <div class="top"><h2>acquaflora</h2><span class="cat">cabelos</span></div>
+      <button class="code" data-code="INGRIDWALCZAK" aria-label="Copiar cupom INGRIDWALCZAK"><b>INGRIDWALCZAK</b><span>copiar</span></button>
+      <a class="shop" href="https://www.acquafloracosmeticos.com.br/" target="_blank" rel="noopener">Clique aqui e compre na Acquaflora</a>
+    </li>
+  </ul>
+  <p class="hint">Toque no cupom para copiar e aplique no carrinho.</p>
+
+  <footer>
+    <p>é marca? vamos criar juntas</p>
+    <a href="https://wa.me/5511983179167?text=Oi!%20Vi%20seu%20link%20na%20bio%20e%20quero%20falar%20sobre%20uma%20parceria." target="_blank" rel="noopener">WhatsApp</a>
+    <a href="https://ingrid-walczak-portfolio-ugc.my.canva.site" target="_blank" rel="noopener">Portfólio</a>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'), t;
+  function show(m){ toast.textContent=m; toast.classList.add('show'); clearTimeout(t); t=setTimeout(function(){toast.classList.remove('show')},1800); }
+  function fallback(text){
+    var ta=document.createElement('textarea'); ta.value=text; ta.setAttribute('readonly','');
+    ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+    var ok=false; try{ ok=document.execCommand('copy'); }catch(e){} document.body.removeChild(ta); return ok;
+  }
+  document.querySelectorAll('.code').forEach(function(btn){
+    var label=btn.querySelector('span');
+    btn.addEventListener('click',function(){
+      var code=btn.dataset.code;
+      var done=function(){ label.textContent='copiado ✓'; show('Cupom '+code+' copiado');
+        setTimeout(function(){ label.textContent='copiar'; },2000); };
+      var fail=function(){ show('Segure o código para copiar: '+code); };
+      if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(code).then(done,function(){ fallback(code)?done():fail(); }); }
+      else{ fallback(code)?done():fail(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
